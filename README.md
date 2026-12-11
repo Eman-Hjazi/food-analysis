@@ -252,8 +252,6 @@ python scripts/build_presentation.py
 - `code-and-data`: لا تعديل على `data/raw/`، وطباعة عدد الصفوف بعد كل ربط أو حذف، و`RANDOM_STATE`.
 - `report-writing`: لا رقم بلا مصدر في الدفتر، ولا كلمة «يسبب» بلا دليل، وقسم للحدود.
 
-بحث المهارات الجاهزة موثّق في [`docs/skills_search.md`](docs/skills_search.md)، واختبار المهارات في [`docs/skills_testing.md`](docs/skills_testing.md).
-
 ## استخدام أدوات الذكاء الاصطناعي
 - **ChatGPT:** المتابعة خطوة بخطوة، وكتابة البرومبتات، وتجهيز الـ skills.
 - **GitHub Copilot مع MCP GitHub:** العمل داخل VS Code وإنشاء الـ Issues وإغلاقها.
